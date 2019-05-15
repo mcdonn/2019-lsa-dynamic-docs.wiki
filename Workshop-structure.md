@@ -1,10 +1,10 @@
 # Structure of the Workshop
 
 1. Introduction slides (30 minutes)
-  - Basic intro to R Markdown
-  - Basic intro to *knitr*
-  - A basic example
-  - A complex example
+  - Basic intro to R Markdown (BR)
+  - Basic intro to *knitr* (BM)
+  - A basic example (BM)
+  - A complex example (BR)
 
 2. Practice (1 hour 15 minutes)
   - Basic intro R Markdown (BR)
@@ -13,8 +13,8 @@
   - Intermediate phonetics paper (BM)
 
 3. Closing (15 minutes)
-  - Address questions/issues 
-  - Show possibilities with *knitr*
+  - Address questions/issues (BM)
+  - Show possibilities with *knitr* (BR)
 
 
 
